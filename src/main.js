@@ -6,6 +6,7 @@ import questionsData from '../data/questions.json'
 import dimensionsData from '../data/dimensions.json'
 import typesData from '../data/types.json'
 import configData from '../data/config.json'
+import catMascot from '../img/cat_img.png'
 
 // 密钥门：页面只存密钥的 SHA-256 哈希，不存明文
 const GATE_HASH = '6109fc1d522ee0f6a807b8f2e6a341f65018028adbd322d4de3453352eea1b2d'
@@ -110,6 +111,10 @@ async function init() {
   )
 
   const ui = config.display?.ui || {}
+  const mascotEl = document.getElementById('intro-mascot')
+  if (mascotEl) mascotEl.src = catMascot
+  // 供 CSS 背景水印使用
+  document.documentElement.style.setProperty('--mascot', `url(${catMascot})`)
   if (searchParamsFlag('screenshot')) {
     document.body.classList.add('screenshot-mode')
   }

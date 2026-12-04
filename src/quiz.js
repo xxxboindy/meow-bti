@@ -17,6 +17,7 @@ export function createQuiz(questions, config, onComplete) {
   const els = {
     fill: document.getElementById('progress-fill'),
     text: document.getElementById('progress-text'),
+    kicker: document.getElementById('question-kicker'),
     qText: document.getElementById('question-text'),
     options: document.getElementById('options'),
   }
@@ -28,18 +29,27 @@ export function createQuiz(questions, config, onComplete) {
   function updateProgress() {
     const pct = (current / totalCount()) * 100
     els.fill.style.width = pct + '%'
-    els.text.textContent = `${current} / ${totalCount()}`
+    els.text.textContent = `${Math.min(current + 1, totalCount())} / ${totalCount()}`
   }
 
   function renderQuestion() {
     const q = queue[current]
     els.qText.textContent = q.text
+    if (els.kicker) {
+      els.kicker.textContent = `猫咪视角 · 第 ${current + 1} 题`
+    }
 
     els.options.innerHTML = ''
-    q.options.forEach((opt) => {
+    q.options.forEach((opt, index) => {
       const btn = document.createElement('button')
       btn.className = 'btn btn-option'
-      btn.textContent = opt.label
+      const key = document.createElement('span')
+      key.className = 'opt-key'
+      key.textContent = String.fromCharCode(65 + index)
+      const label = document.createElement('span')
+      label.className = 'opt-label'
+      label.textContent = opt.label
+      btn.append(key, label)
       btn.addEventListener('click', () => selectOption(q, opt))
       els.options.appendChild(btn)
     })
