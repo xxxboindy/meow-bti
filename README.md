@@ -1,8 +1,16 @@
-# CatBTI（猫BTI）· 测一测你是什么猫
+# Meow BTI（猫BTI）· 测一测你是什么猫
 
-> **CatBTI（猫BTI）**：测一测你是什么猫。十五维「猫格」整活问卷，语境锁定在干饭、贴贴、跑酷、装睡、巡领地与人类腿边；**与 MBTI 完全无关**，仅供娱乐，与任何临床/动物行为鉴定无关。
+> **Meow BTI（猫BTI）**：测一测你是什么猫。十五维「猫格」整活问卷，语境锁定在干饭、贴贴、跑酷、装睡、巡领地与人类腿边；**与 MBTI 完全无关**，仅供娱乐，与任何临床/动物行为鉴定无关。
 
 开源数据驱动的小测验：改仓库里的题目与猫格数据即可定制，无需动核心代码。
+
+## 来源与致谢
+
+**本项目 based on [CatBTI](https://github.com/ut01/CatBTI)（线上站点：<https://catbti.site>）**，沿用其题目数据结构、15 维评分算法与猫格体系，遵循 MIT 许可证二次开发。
+
+- 上游项目版权归 CatBTI 原作者所有，本仓库保留其版权声明（见 [LICENSE](LICENSE)）。
+- 本项目在上游基础上做了品牌与文案改造（项目名称 Meow BTI、视觉与页面文案），并独立部署维护。
+- 如你是上游作者并希望调整署名方式，请开 issue 联系。
 
 ## 在线体验
 
@@ -44,8 +52,8 @@
 请使用 Vite 开发服务器（不要直接双击打开 `index.html`）。
 
 ```bash
-git clone https://github.com/ut01/CatBTI.git
-cd CatBTI
+git clone https://github.com/xxxboindy/meow-bti.git
+cd meow-bti
 
 npm install
 npm run dev
@@ -74,8 +82,8 @@ npm run build:subdir
 
 ## 声明
 
-本测试仅供娱乐。真养宠问题请咨询兽医或认证行为师。
+本测试仅供娱乐，不构成心理测评或人格诊断。真养宠问题请咨询兽医或认证行为师。
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE) · 本项目 based on [CatBTI](https://github.com/ut01/CatBTI)，原始版权声明随本项目一并保留。
