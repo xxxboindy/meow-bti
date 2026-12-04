@@ -8,7 +8,7 @@ import typesData from '../data/types.json'
 import configData from '../data/config.json'
 
 // 密钥门：页面只存密钥的 SHA-256 哈希，不存明文
-const GATE_HASH = '3ffd8921dec5677fd53682577ff5ee7ab026ccaf2abd5ed7b0a5af638d596322'
+const GATE_HASH = '6109fc1d522ee0f6a807b8f2e6a341f65018028adbd322d4de3453352eea1b2d'
 const GATE_STORAGE = 'meowbti_unlocked'
 
 async function sha256Hex(str) {
